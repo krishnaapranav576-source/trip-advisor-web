@@ -44,9 +44,10 @@ body {
     background-color: #F7F7F7;
     border-radius: 20px;
 }
- .navbarforphone{
+
+.navbarforphone {
     display: none;
- }
+}
 
 .navbar-signin {
     display: flex;
@@ -121,7 +122,7 @@ body {
     font-size: 18px;
     background-color: #F7F7F7;
     box-shadow: 3px 1px 3px 3px #888888;
-    
+
 
 
 
@@ -182,7 +183,7 @@ body {
     width: 100%;
     border-radius: 15px;
     margin-top: 10px;
-    
+
 
 
 }
@@ -472,18 +473,19 @@ body {
     margin: 10px;
 
 }
-.ads4{
+
+.ads4 {
     position: relative;
 }
 
-.ads4__popup{
-    border: solid transparent 1px ;
+.ads4__popup {
+    border: solid transparent 1px;
     position: absolute;
     top: 40%;
     left: 20%;
     font-size: x-large;
     padding: 10px;
-    background-color:#002B11;
+    background-color: #002B11;
     border-radius: 15px;
     color: white;
     width: 20%;
@@ -497,17 +499,19 @@ body {
 
 
 @keyframes trans {
-    0%{
+    0% {
         transform: scale(o);
         opacity: 0;
-        
+
     }
-    100%{
+
+    100% {
         transform: scale(1);
         opacity: 1;
-        
+
     }
 }
+
 .footer {
     padding: 10px;
     background-color: #F7F7F7;
@@ -561,25 +565,29 @@ body {
 .footer-s1__s12 {
     margin-right: 40px;
 }
-.footer-s2{
+
+.footer-s2 {
     display: flex;
     justify-content: space-between;
     color: #768A79;
 }
-.footer-s2__s1{
-   margin-left: 5%;
+
+.footer-s2__s1 {
+    margin-left: 5%;
     display: flex;
     flex-direction: column;
     justify-content: space-around;
     width: 60%;
     font-size: 12px;
 }
-.footer-s2__s2{
+
+.footer-s2__s2 {
     display: flex;
     gap: 10px;
-    
+
 }
-.footer-s2__s2 p{
+
+.footer-s2__s2 p {
     display: flex;
     gap: 40px;
     padding: 10px;
@@ -588,13 +596,14 @@ body {
     flex-basis: 20px;
     border-radius: 20px;
     background-color: white;
-    
+
 }
 
-.footer-s2__s2 select{
+.footer-s2__s2 select {
     border: none;
 }
-.footer-s2__s2 :focus{
+
+.footer-s2__s2 :focus {
     text-decoration: none;
 }
 
@@ -613,16 +622,19 @@ body {
         width: 100px;
         height: 50px;
     }
-    .navbar-info{
+
+    .navbar-info {
         display: none;
     }
-    .navbar-signin{
+
+    .navbar-signin {
         display: none;
 
     }
-    .navbarforphone{
+
+    .navbarforphone {
         display: flex;
-        
+
         justify-content: space-between;
     }
 
@@ -641,19 +653,20 @@ body {
         display: flex;
         justify-content: center;
         border: solid transparent 2px;
-       border-radius: 30px;
-         background-color: #F7F7F7;
+        border-radius: 30px;
+        background-color: #F7F7F7;
         box-shadow: 2px 1px 2px 2px #888888;
 
     }
-    .search-bar{
+
+    .search-bar {
         flex-basis: auto;
     }
 
 
     .ads-card {
         padding: 10px;
-width:auto;
+        width: auto;
         display: flex;
         flex-direction: column;
         font-size: 10px;
@@ -661,7 +674,7 @@ width:auto;
 
 
     }
-    .ads-card img{
+    .ads-card img {
         height: auto;
     }
 
@@ -687,7 +700,8 @@ width:auto;
         display: flex;
         flex-direction: column;
     }
-    .ads2-container__image img{
+
+    .ads2-container__image img {
         height: 300px;
         width: 400px;
     }
@@ -702,7 +716,7 @@ width:auto;
 
     .search {
         margin: 2%;
-        width: 460px;
+        width: 440px;
         height: 100px;
         border-radius: 10px;
         background-color: #F7F7F7;
@@ -723,38 +737,41 @@ width:auto;
         margin-bottom: 5px;
     }
 
-   
 
-   
+
+
     .categories {
-       
-          overflow-x: auto;
-    
+
+        overflow-x: auto;
+
 
     }
 
-   
-   
-    .ads3-container{
+
+
+    .ads3-container {
         width: auto;
         display: flex;
         flex-direction: column;
         padding: 10px;
-        
-        
+
+
     }
-    .ads3-container__image img{
-        
+
+    .ads3-container__image img {
+
         height: 300px;
         width: 400px;
     }
-    .ads4{
+
+    .ads4 {
         width: auto;
     }
-    .ads4 h3{
+
+    .ads4 h3 {
         width: 100px;
         height: auto;
-      font-size: 17px;
+        font-size: 17px;
     }
 
 }
